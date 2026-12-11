@@ -323,6 +323,10 @@ html { scroll-behavior: smooth; }
 @media (max-width: 980px) {
   .layout { grid-template-columns: 1fr; gap: 28px; }
   .sidebar { position: static; }
+  /* Stacked layout: the article's CTA band and the sidebar CTA would sit back to back.
+     Keep only the sidebar CTA, moved to the end of the sidebar so it lands just above the footer. */
+  .content .cta-band { display: none; }
+  .sidebar .side-cta { order: 99; }
   .footer-top { grid-template-columns: 1fr; gap: 30px; }
 
   .topbar { display: none; }
